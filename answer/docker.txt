@@ -1,0 +1,4 @@
+NAMES                 IMAGE                   STATUS                    PORTS
+vklab2-rag-api-1      vklab2-rag-api          Up 50 seconds (healthy)   127.0.0.1:8080->8080/tcp
+vklab2-rag-ollama-1   alpine/ollama:0.40.17   Up 23 minutes (healthy)   11434/tcp
+vklab2-rag-qdrant-1   qdrant/qdrant:v1.20.2   Up 23 minutes             6333-6334/tcp

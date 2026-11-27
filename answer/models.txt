@@ -1,0 +1,3 @@
+NAME                    ID              SIZE      MODIFIED           
+qwen3:1.7b              8f68893c685c    1.4 GB    About a minute ago    
+qwen3-embedding:0.6b    ac6da0dfba84    639 MB    20 minutes ago        

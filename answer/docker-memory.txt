@@ -1,0 +1,4 @@
+NAME                  MEM USAGE / LIMIT
+vklab2-rag-api-1      40.48MiB / 7.654GiB
+vklab2-rag-qdrant-1   385.5MiB / 7.654GiB
+vklab2-rag-ollama-1   1.223GiB / 7.654GiB

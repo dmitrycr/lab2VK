@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="variant-3" name="Поиск по регламентам">
+    <mxGraphModel dx="1650" dy="1000" grid="0" page="1" pageScale="1" pageWidth="1650" pageHeight="1000" background="#f7f9fc">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Поиск по корпоративным регламентам" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=38;fontColor=#182941;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="49" y="33" width="1300" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Практическая №2  /  Вариант 3  /  RAG и векторная база данных" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="51" y="88" width="1400" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="offline" value="" style="rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#ffffff;strokeColor=#cbd6e5;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="48" y="145" width="1554" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="offline-heading" value="Пакетная индексация" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=22;fontColor=#182941;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="74" y="164" width="360" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="offline-note" value="Новый снимок корпуса публикуется переключением алиаса" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="418" y="167" width="850" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="online" value="" style="rounded=1;absoluteArcSize=1;arcSize=18;fillColor=#ffffff;strokeColor=#cbd6e5;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="48" y="406" width="1554" height="469" as="geometry" />
+        </mxCell>
+        <mxCell id="online-heading" value="Обработка запроса" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=22;fontColor=#182941;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="74" y="425" width="360" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="online-note" value="Векторный и полнотекстовый поиск по одному снимку документов" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="418" y="428" width="850" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="files" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Регламенты&lt;/b&gt;&lt;br&gt;PDF и DOCX&lt;br&gt;Каталог оригиналов&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#263e57;fillColor=#ffffff;strokeColor=#8091a5;" parent="1" vertex="1">
+          <mxGeometry x="74" y="223" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="ingest" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Ingestion&lt;/b&gt;&lt;br&gt;pypdf и python-docx&lt;br&gt;Страницы, разделы, SHA-256&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#15554c;fillColor=#e2f5f1;strokeColor=#329080;" parent="1" vertex="1">
+          <mxGeometry x="394" y="223" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="chunk" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Chunking&lt;/b&gt;&lt;br&gt;До 110 слов, перекрытие 20&lt;br&gt;Версия и место в источнике&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#15554c;fillColor=#e2f5f1;strokeColor=#329080;" parent="1" vertex="1">
+          <mxGeometry x="714" y="223" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="doc-vector" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Embedding&lt;/b&gt;&lt;br&gt;Ollama · Qwen3-Embedding&lt;br&gt;1024 координаты&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#15554c;fillColor=#e2f5f1;strokeColor=#329080;" parent="1" vertex="1">
+          <mxGeometry x="1034" y="223" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="index" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Qdrant&lt;/b&gt;&lt;br&gt;HNSW · Cosine и BM25&lt;br&gt;Алиас regulations&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#774b16;fillColor=#fff0d5;strokeColor=#be832b;" parent="1" vertex="1">
+          <mxGeometry x="1354" y="223" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="question" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Вопрос сотрудника&lt;/b&gt;&lt;br&gt;POST /search · POST /ask&lt;br&gt;Вопрос по регламенту&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#263e57;fillColor=#ffffff;strokeColor=#8091a5;" parent="1" vertex="1">
+          <mxGeometry x="74" y="541" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="query-vector" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Вектор запроса&lt;/b&gt;&lt;br&gt;Та же модель Qwen3&lt;br&gt;Инструкция для поиска&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#294e83;fillColor=#e2eeff;strokeColor=#537fbc;" parent="1" vertex="1">
+          <mxGeometry x="394" y="541" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="retrieve" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Гибридный поиск&lt;/b&gt;&lt;br&gt;До 20 кандидатов на ветвь&lt;br&gt;RRF объединяет позиции&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#294e83;fillColor=#e2eeff;strokeColor=#537fbc;" parent="1" vertex="1">
+          <mxGeometry x="714" y="541" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Генерация&lt;/b&gt;&lt;br&gt;Ollama · Qwen3 1.7B&lt;br&gt;Выбор дословных выдержек&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#5d3c85;fillColor=#f1e9ff;strokeColor=#8656b5;" parent="1" vertex="1">
+          <mxGeometry x="1034" y="541" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="reply" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Ответ сотруднику&lt;/b&gt;&lt;br&gt;Цитаты с местом в документе&lt;br&gt;Или отказ при нехватке данных&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#263e57;fillColor=#ffffff;strokeColor=#8091a5;" parent="1" vertex="1">
+          <mxGeometry x="1354" y="541" width="222" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="eval" value="&lt;div style=&quot;line-height:1.52&quot;&gt;&lt;b style=&quot;font-size:19px&quot;&gt;Оценка поиска&lt;/b&gt;&lt;br&gt;12 размеченных вопросов&lt;br&gt;Hit@1 · Recall@5 · MRR@5&lt;/div&gt;" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fontFamily=Arial;fontSize=13;fontColor=#294e83;fillColor=#e2eeff;strokeColor=#537fbc;" parent="1" vertex="1">
+          <mxGeometry x="1058" y="743" width="265" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-1" value="файлы" edge="1" parent="1" source="files" target="ingest" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-2" value="текст +&lt;br&gt;метаданные" edge="1" parent="1" source="ingest" target="chunk" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-25" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-3" value="фрагменты" edge="1" parent="1" source="chunk" target="doc-vector" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-4" value="векторы +&lt;br&gt;текст" edge="1" parent="1" source="doc-vector" target="index" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-25" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-5" value="актуальная коллекция · HNSW и BM25" edge="1" parent="1" source="index" target="retrieve" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;entryX=0.5000;entryY=0.0000;">
+          <mxGeometry relative="1" x="0.1" y="-17" as="geometry">
+            <Array as="points">
+              <mxPoint x="1465" y="480" />
+              <mxPoint x="825" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-6" value="вопрос" edge="1" parent="1" source="question" target="query-vector" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-7" value="вектор" edge="1" parent="1" source="query-vector" target="retrieve" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-8" value="текст вопроса для BM25" edge="1" parent="1" source="question" target="retrieve" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5000;exitY=1.0000;entryX=0.1892;entryY=1.0000;">
+          <mxGeometry relative="1" x="0.02" y="-16" as="geometry">
+            <Array as="points">
+              <mxPoint x="185" y="726" />
+              <mxPoint x="756" y="726" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow-9" value="вопрос +&lt;br&gt;топ-3 фрагмента" edge="1" parent="1" source="retrieve" target="llm" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-25" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-10" value="ответ +&lt;br&gt;цитаты" edge="1" parent="1" source="llm" target="reply" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;entryX=0.0000;entryY=0.5000;">
+          <mxGeometry relative="1" x="0" y="-25" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow-11" value="ранги выдачи /search" edge="1" parent="1" source="retrieve" target="eval" style="endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526b86;html=1;fontFamily=Arial;fontColor=#455971;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.8108;exitY=1.0000;entryX=0.0000;entryY=0.4947;">
+          <mxGeometry relative="1" x="0.47" y="-17" as="geometry">
+            <Array as="points">
+              <mxPoint x="894" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-label" value="Легенда" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#182941;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="51" y="907" width="100" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-endpoint" value="" style="rounded=1;absoluteArcSize=1;arcSize=4;fillColor=#ffffff;strokeColor=#8091a5;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="166" y="909" width="17" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-endpoint" value="Источники и интерфейс" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="191" y="905" width="250" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-ingest" value="" style="rounded=1;absoluteArcSize=1;arcSize=4;fillColor=#e2f5f1;strokeColor=#329080;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="439" y="909" width="17" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-ingest" value="Подготовка данных" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="464" y="905" width="250" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-store" value="" style="rounded=1;absoluteArcSize=1;arcSize=4;fillColor=#fff0d5;strokeColor=#be832b;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="695" y="909" width="17" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-store" value="Векторный и текстовый индекс" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="720" y="905" width="250" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-search" value="" style="rounded=1;absoluteArcSize=1;arcSize=4;fillColor=#e2eeff;strokeColor=#537fbc;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="1059" y="909" width="17" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-search" value="Поиск и оценка" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="1084" y="905" width="250" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-generate" value="" style="rounded=1;absoluteArcSize=1;arcSize=4;fillColor=#f1e9ff;strokeColor=#8656b5;connectable=0;" parent="1" vertex="1">
+          <mxGeometry x="1315" y="909" width="17" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-text-generate" value="Генерация" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#455971;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="1340" y="905" width="250" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

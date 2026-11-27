@@ -1,0 +1,387 @@
+{
+  "queries": 12,
+  "metrics": {
+    "dense": {
+      "hit_at_1": 0.9167,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9583,
+      "p50_ms": 93.2
+    },
+    "bm25": {
+      "hit_at_1": 0.75,
+      "recall_at_5": 0.875,
+      "mrr_at_5": 0.8194,
+      "p50_ms": 1.85
+    },
+    "hybrid": {
+      "hit_at_1": 0.9167,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9583,
+      "p50_ms": 72.55
+    }
+  },
+  "details": [
+    {
+      "id": "q01",
+      "expected": [
+        "security.pdf#page:1"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:1",
+        "ms": 1433.4
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:1",
+        "ms": 2.3
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:1",
+        "ms": 74.0
+      }
+    },
+    {
+      "id": "q02",
+      "expected": [
+        "security.pdf#page:2"
+      ],
+      "dense": {
+        "hit_at_1": 0,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.5,
+        "first_relevant_rank": 2,
+        "top_1": "security.pdf#page:1",
+        "ms": 121.8
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:2",
+        "ms": 2.1
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:2",
+        "ms": 71.1
+      }
+    },
+    {
+      "id": "q03",
+      "expected": [
+        "security.pdf#page:1"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:1",
+        "ms": 296.5
+      },
+      "bm25": {
+        "hit_at_1": 0,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.5,
+        "first_relevant_rank": 2,
+        "top_1": "remote-work.docx#section:1",
+        "ms": 1.8
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:1",
+        "ms": 90.9
+      }
+    },
+    {
+      "id": "q04",
+      "expected": [
+        "security.pdf#page:3"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:3",
+        "ms": 57.4
+      },
+      "bm25": {
+        "hit_at_1": 0,
+        "recall_at_5": 0.0,
+        "mrr_at_5": 0,
+        "first_relevant_rank": null,
+        "top_1": "remote-work.docx#section:1",
+        "ms": 1.7
+      },
+      "hybrid": {
+        "hit_at_1": 0,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.5,
+        "first_relevant_rank": 2,
+        "top_1": "remote-work.docx#section:1",
+        "ms": 121.1
+      }
+    },
+    {
+      "id": "q05",
+      "expected": [
+        "access.pdf#page:1"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "access.pdf#page:1",
+        "ms": 100.0
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "access.pdf#page:1",
+        "ms": 2.8
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "access.pdf#page:1",
+        "ms": 56.2
+      }
+    },
+    {
+      "id": "q06",
+      "expected": [
+        "access.pdf#page:3"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "access.pdf#page:3",
+        "ms": 137.8
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "access.pdf#page:3",
+        "ms": 2.0
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "access.pdf#page:3",
+        "ms": 110.8
+      }
+    },
+    {
+      "id": "q07",
+      "expected": [
+        "remote-work.docx#section:3"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "remote-work.docx#section:3",
+        "ms": 99.2
+      },
+      "bm25": {
+        "hit_at_1": 0,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.3333333333333333,
+        "first_relevant_rank": 3,
+        "top_1": "access.pdf#page:2",
+        "ms": 9.8
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "remote-work.docx#section:3",
+        "ms": 156.1
+      }
+    },
+    {
+      "id": "q08",
+      "expected": [
+        "remote-work.docx#section:2"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "remote-work.docx#section:2",
+        "ms": 54.3
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "remote-work.docx#section:2",
+        "ms": 1.4
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "remote-work.docx#section:2",
+        "ms": 49.1
+      }
+    },
+    {
+      "id": "q09",
+      "expected": [
+        "expenses.docx#section:2"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:2",
+        "ms": 69.1
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:2",
+        "ms": 1.8
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:2",
+        "ms": 63.9
+      }
+    },
+    {
+      "id": "q10",
+      "expected": [
+        "expenses.docx#section:3"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:3",
+        "ms": 82.6
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:3",
+        "ms": 1.9
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:3",
+        "ms": 53.4
+      }
+    },
+    {
+      "id": "q11",
+      "expected": [
+        "security.pdf#page:3",
+        "expenses.docx#section:4"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:4",
+        "ms": 87.2
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 0.5,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:4",
+        "ms": 1.8
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "expenses.docx#section:4",
+        "ms": 84.7
+      }
+    },
+    {
+      "id": "q12",
+      "expected": [
+        "security.pdf#page:2",
+        "access.pdf#page:1"
+      ],
+      "dense": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:2",
+        "ms": 56.9
+      },
+      "bm25": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:2",
+        "ms": 1.3
+      },
+      "hybrid": {
+        "hit_at_1": 1,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "first_relevant_rank": 1,
+        "top_1": "security.pdf#page:2",
+        "ms": 47.9
+      }
+    }
+  ]
+}

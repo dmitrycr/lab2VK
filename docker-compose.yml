@@ -1,0 +1,45 @@
+name: vklab2-rag
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.2
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  ollama:
+    image: alpine/ollama:0.40.17
+    environment:
+      OLLAMA_MODELS: /models
+      OLLAMA_MAX_LOADED_MODELS: '1'
+      OLLAMA_NUM_PARALLEL: '1'
+    volumes:
+      - ollama_models:/models
+    healthcheck:
+      test: [CMD, ollama, list]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
+  api:
+    build: .
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      OLLAMA_URL: http://ollama:11434
+    depends_on:
+      qdrant:
+        condition: service_started
+      ollama:
+        condition: service_healthy
+    ports:
+      - '127.0.0.1:${RAG_PORT:-8080}:8080'
+    volumes:
+      - ./data/documents:/lab/data/documents:ro
+    healthcheck:
+      test: [CMD, python, -c, "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=3).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
+volumes:
+  qdrant_data:
+  ollama_models:

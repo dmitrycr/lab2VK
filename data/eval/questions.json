@@ -1,0 +1,14 @@
+[
+  {"id":"q01", "question":"Что предписывает ИБ-17.042?", "relevant":["security.pdf#page:1"]},
+  {"id":"q02", "question":"ИБ-17.024", "relevant":["security.pdf#page:2"]},
+  {"id":"q03", "question":"Могу ли я вынести рабочий архив на флешке?", "relevant":["security.pdf#page:1"]},
+  {"id":"q04", "question":"У меня исчез рабочий лэптоп, куда сразу сообщать?", "relevant":["security.pdf#page:3"]},
+  {"id":"q05", "question":"Сколько часов действует гостевой пропуск?", "relevant":["access.pdf#page:1"]},
+  {"id":"q06", "question":"Хочу встретить посылку в холле. Нужно ли заранее оформлять курьеру допуск?", "relevant":["access.pdf#page:3"]},
+  {"id":"q07", "question":"Домашний интернет внезапно пропал и я не могу работать. Как связаться с руководителем?", "relevant":["remote-work.docx#section:3"]},
+  {"id":"q08", "question":"Через сколько минут бездействия VPN разрывает соединение?", "relevant":["remote-work.docx#section:2"]},
+  {"id":"q09", "question":"Какой лимит на гостиницу в Казани?", "relevant":["expenses.docx#section:2"]},
+  {"id":"q10", "question":"В какой срок подать авансовый отчёт после командировки?", "relevant":["expenses.docx#section:3"]},
+  {"id":"q11", "question":"Как действовать, если забыл рабочую технику в такси, и вернут ли стоимость поездки в аэропорт в командировке?", "relevant":["security.pdf#page:3","expenses.docx#section:4"]},
+  {"id":"q12", "question":"Как долго действует пароль Wi-Fi для посетителя и сколько времени действует сам гостевой пропуск?", "relevant":["security.pdf#page:2","access.pdf#page:1"]}
+]

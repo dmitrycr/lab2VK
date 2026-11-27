@@ -1,0 +1,7 @@
+**
+!requirements.txt
+!rag/
+!rag/*.py
+!data/
+!data/eval/
+!data/eval/*.json
